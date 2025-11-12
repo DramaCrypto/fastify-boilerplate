@@ -1,6 +1,6 @@
 # Fastify-Typescript
 Typescript based rest-API boilerplate with mongoose and fastify framework.
-
+Base code for mini-game ledger
 ## How to use
 
 ### 1. Clone this repo & install dependencies
